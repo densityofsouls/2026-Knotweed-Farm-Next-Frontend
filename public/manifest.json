@@ -1,0 +1,27 @@
+{
+  "name": "Knotweed Farm - NYS Licensed Cannabis Dispensary",
+  "short_name": "Knotweed Farm",
+  "description": "Cultivated in the Western Catskills. NYS licensed cannabis dispensary in Hancock, NY.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F2",
+  "theme_color": "#285A3C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "scope": "/",
+  "lang": "en-US"
+}
